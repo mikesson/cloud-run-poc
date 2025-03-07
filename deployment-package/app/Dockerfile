@@ -1,4 +1,4 @@
-FROM python:3.8
+FROM python:3.11
 
 # Update pip
 RUN pip install -U pip
